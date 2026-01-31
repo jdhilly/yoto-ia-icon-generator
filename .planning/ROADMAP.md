@@ -43,6 +43,10 @@ Plans:
 **Goal:** User can create a 16x16 pixel PNG from an icon name.
 **Dependencies:** Phase 1
 **Requirements:** CLI-02, GEN-01, GEN-02, GEN-03, GEN-04, GEN-05, GEN-06
+**Plans:** 1 plan
+
+Plans:
+- [ ] 03-01-PLAN.md — Claude API pixel grid generation and PNG rendering
 
 **Success Criteria:**
 1. User runs `yoto-icon generate moon` and gets a `moon.png` file in current directory
