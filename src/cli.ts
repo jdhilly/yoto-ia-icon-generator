@@ -5,6 +5,7 @@
 
 import { Command } from "commander";
 import { getApiKey } from "./config.js";
+import { suggestIcons } from "./suggest.js";
 
 export const program = new Command();
 
@@ -37,9 +38,15 @@ function requireApiKey(): string {
 program
   .command("suggest <description>")
   .description("Analyze a text description and suggest fitting icon names")
-  .action((description: string) => {
-    requireApiKey();
-    console.log(`Coming soon: suggest icons for "${description}"`);
+  .action(async (description: string) => {
+    try {
+      const apiKey = requireApiKey();
+      const suggestions = await suggestIcons(description, apiKey);
+      suggestions.forEach((s) => console.log(s));
+    } catch (error) {
+      console.error(`Error: ${error instanceof Error ? error.message : error}`);
+      process.exit(1);
+    }
   });
 
 program
