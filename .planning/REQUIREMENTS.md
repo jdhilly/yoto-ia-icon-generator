@@ -57,8 +57,8 @@
 |-------------|-------|--------|
 | CLI-01 | Phase 2 | Pending |
 | CLI-02 | Phase 3 | Pending |
-| CLI-03 | Phase 1 | Pending |
-| CLI-04 | Phase 1 | Pending |
+| CLI-03 | Phase 1 | Complete |
+| CLI-04 | Phase 1 | Complete |
 | SUG-01 | Phase 2 | Pending |
 | SUG-02 | Phase 2 | Pending |
 | SUG-03 | Phase 2 | Pending |
@@ -68,9 +68,9 @@
 | GEN-04 | Phase 3 | Pending |
 | GEN-05 | Phase 3 | Pending |
 | GEN-06 | Phase 3 | Pending |
-| SET-01 | Phase 1 | Pending |
-| SET-02 | Phase 1 | Pending |
-| SET-03 | Phase 1 | Pending |
+| SET-01 | Phase 1 | Complete |
+| SET-02 | Phase 1 | Complete |
+| SET-03 | Phase 1 | Complete |
 
 **Coverage:**
 - v1 requirements: 16 total

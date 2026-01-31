@@ -17,7 +17,7 @@ Three phases that mirror the user workflow: foundation, then the two core comman
 **Plans:** 1 plan
 
 Plans:
-- [ ] 01-01-PLAN.md — TypeScript CLI scaffolding, help output, and API key handling
+- [x] 01-01-PLAN.md — TypeScript CLI scaffolding, help output, and API key handling
 
 **Success Criteria:**
 1. User can install package via `npm install -g yoto-icon` and run `yoto-icon --help`
@@ -50,11 +50,11 @@ Plans:
 
 | Phase | Status | Requirements | Completion |
 |-------|--------|--------------|------------|
-| 1 - Foundation | Not started | 5 | 0% |
+| 1 - Foundation | Complete | 5 | 100% |
 | 2 - Suggest Command | Not started | 4 | 0% |
 | 3 - Generate Command | Not started | 7 | 0% |
 
-**Total:** 0/16 requirements complete (0%)
+**Total:** 5/16 requirements complete (31%)
 
 ---
 *Roadmap created: 2025-01-31*
