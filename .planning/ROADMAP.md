@@ -29,6 +29,10 @@ Plans:
 **Goal:** User can get icon name ideas from a playlist description.
 **Dependencies:** Phase 1
 **Requirements:** CLI-01, SUG-01, SUG-02, SUG-03
+**Plans:** 1 plan
+
+Plans:
+- [ ] 02-01-PLAN.md — Claude API integration and suggest command implementation
 
 **Success Criteria:**
 1. User runs `yoto-icon suggest "bedtime stories"` and sees 3-5 icon name suggestions
