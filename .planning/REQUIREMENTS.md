@@ -1,0 +1,82 @@
+# Requirements: Yoto Icon Generator
+
+**Defined:** 2025-01-31
+**Core Value:** Go from playlist description to a fitting 16x16 icon with minimal effort
+
+## v1 Requirements
+
+### CLI
+
+- [ ] **CLI-01**: User can run `yoto-icon suggest "<text>"` to get icon name suggestions
+- [ ] **CLI-02**: User can run `yoto-icon generate <icon-name>` to create a PNG
+- [ ] **CLI-03**: CLI provides helpful error messages for invalid input
+- [ ] **CLI-04**: CLI shows usage help with `--help`
+
+### Suggest Command
+
+- [ ] **SUG-01**: Analyzes input text and returns 3-5 icon name suggestions
+- [ ] **SUG-02**: Uses Claude API to understand text context
+- [ ] **SUG-03**: Outputs suggestions as simple list to stdout
+
+### Generate Command
+
+- [ ] **GEN-01**: Creates 16x16 pixel PNG from icon name
+- [ ] **GEN-02**: Uses Claude API to generate pixel grid (16x16 hex color array)
+- [ ] **GEN-03**: Renders pixel grid to PNG file
+- [ ] **GEN-04**: Saves file as `<icon-name>.png` in current directory
+- [ ] **GEN-05**: Uses cute, colorful Yoto-style aesthetic (baked into prompt)
+- [ ] **GEN-06**: Deterministic output (same input = same icon)
+
+### Setup
+
+- [ ] **SET-01**: Reads Claude API key from `ANTHROPIC_API_KEY` environment variable
+- [ ] **SET-02**: Optional `--api-key` flag overrides env variable (for both commands)
+- [ ] **SET-03**: Installable via npm (global or local)
+
+## v2 Requirements
+
+### Enhancements
+
+- **ENH-01**: Batch generation from multiple icon names
+- **ENH-02**: Custom output directory via `--output` flag
+- **ENH-03**: Style variations via `--style` flag
+- **ENH-04**: Preview mode (ASCII art in terminal before PNG)
+
+## Out of Scope
+
+| Feature | Reason |
+|---------|--------|
+| Web UI | CLI-first for v1, keeps it simple |
+| Direct Yoto upload | Manual upload is fine, avoids API complexity |
+| Sprite library | Using Claude reasoning instead |
+| Image editing/tweaking | Generate and done, no iterative editing |
+
+## Traceability
+
+| Requirement | Phase | Status |
+|-------------|-------|--------|
+| CLI-01 | TBD | Pending |
+| CLI-02 | TBD | Pending |
+| CLI-03 | TBD | Pending |
+| CLI-04 | TBD | Pending |
+| SUG-01 | TBD | Pending |
+| SUG-02 | TBD | Pending |
+| SUG-03 | TBD | Pending |
+| GEN-01 | TBD | Pending |
+| GEN-02 | TBD | Pending |
+| GEN-03 | TBD | Pending |
+| GEN-04 | TBD | Pending |
+| GEN-05 | TBD | Pending |
+| GEN-06 | TBD | Pending |
+| SET-01 | TBD | Pending |
+| SET-02 | TBD | Pending |
+| SET-03 | TBD | Pending |
+
+**Coverage:**
+- v1 requirements: 16 total
+- Mapped to phases: 0
+- Unmapped: 16
+
+---
+*Requirements defined: 2025-01-31*
+*Last updated: 2025-01-31 after initial definition*
