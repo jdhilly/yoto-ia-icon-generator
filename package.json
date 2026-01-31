@@ -1,0 +1,34 @@
+{
+  "name": "yoto-icon",
+  "version": "0.1.0",
+  "description": "CLI tool that generates 16x16 pixel icons for Yoto audio player content",
+  "type": "module",
+  "main": "dist/index.js",
+  "bin": {
+    "yoto-icon": "dist/index.js"
+  },
+  "scripts": {
+    "build": "tsc",
+    "start": "node dist/index.js"
+  },
+  "keywords": [
+    "yoto",
+    "icon",
+    "pixel-art",
+    "cli",
+    "generator"
+  ],
+  "author": "",
+  "license": "MIT",
+  "dependencies": {
+    "@anthropic-ai/sdk": "^0.39.0",
+    "commander": "^13.1.0"
+  },
+  "devDependencies": {
+    "@types/node": "^22.13.1",
+    "typescript": "^5.7.3"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  }
+}
