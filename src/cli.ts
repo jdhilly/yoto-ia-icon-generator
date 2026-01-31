@@ -1,0 +1,59 @@
+/**
+ * CLI setup using Commander.
+ * Defines commands, options, and help output for yoto-icon.
+ */
+
+import { Command } from "commander";
+import { getApiKey } from "./config.js";
+
+export const program = new Command();
+
+program
+  .name("yoto-icon")
+  .description(
+    "Generate 16x16 pixel icons for Yoto audio player content using Claude AI"
+  )
+  .version("0.1.0")
+  .option(
+    "--api-key <key>",
+    "Override ANTHROPIC_API_KEY environment variable"
+  );
+
+/**
+ * Validate that an API key is available.
+ * Exits with error if no API key is found.
+ */
+function requireApiKey(): string {
+  const apiKey = getApiKey(program.opts().apiKey);
+  if (!apiKey) {
+    console.error(
+      "Error: Missing API key. Set ANTHROPIC_API_KEY environment variable or use --api-key flag."
+    );
+    process.exit(1);
+  }
+  return apiKey;
+}
+
+program
+  .command("suggest <description>")
+  .description("Analyze a text description and suggest fitting icon names")
+  .action((description: string) => {
+    requireApiKey();
+    console.log(`Coming soon: suggest icons for "${description}"`);
+  });
+
+program
+  .command("generate <icon-name>")
+  .description("Generate a 16x16 pixel art PNG from an icon name")
+  .action((iconName: string) => {
+    requireApiKey();
+    console.log(`Coming soon: generate icon for "${iconName}"`);
+  });
+
+// Handle unknown commands
+program.on("command:*", (operands) => {
+  console.error(`Error: Unknown command '${operands[0]}'.`);
+  console.error("");
+  console.error("Run 'yoto-icon --help' to see available commands.");
+  process.exit(1);
+});
