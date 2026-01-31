@@ -7,16 +7,16 @@
 
 ### CLI
 
-- [ ] **CLI-01**: User can run `yoto-icon suggest "<text>"` to get icon name suggestions
+- [x] **CLI-01**: User can run `yoto-icon suggest "<text>"` to get icon name suggestions
 - [ ] **CLI-02**: User can run `yoto-icon generate <icon-name>` to create a PNG
 - [ ] **CLI-03**: CLI provides helpful error messages for invalid input
 - [ ] **CLI-04**: CLI shows usage help with `--help`
 
 ### Suggest Command
 
-- [ ] **SUG-01**: Analyzes input text and returns 3-5 icon name suggestions
-- [ ] **SUG-02**: Uses Claude API to understand text context
-- [ ] **SUG-03**: Outputs suggestions as simple list to stdout
+- [x] **SUG-01**: Analyzes input text and returns 3-5 icon name suggestions
+- [x] **SUG-02**: Uses Claude API to understand text context
+- [x] **SUG-03**: Outputs suggestions as simple list to stdout
 
 ### Generate Command
 
@@ -55,13 +55,13 @@
 
 | Requirement | Phase | Status |
 |-------------|-------|--------|
-| CLI-01 | Phase 2 | Pending |
+| CLI-01 | Phase 2 | Complete |
 | CLI-02 | Phase 3 | Pending |
 | CLI-03 | Phase 1 | Complete |
 | CLI-04 | Phase 1 | Complete |
-| SUG-01 | Phase 2 | Pending |
-| SUG-02 | Phase 2 | Pending |
-| SUG-03 | Phase 2 | Pending |
+| SUG-01 | Phase 2 | Complete |
+| SUG-02 | Phase 2 | Complete |
+| SUG-03 | Phase 2 | Complete |
 | GEN-01 | Phase 3 | Pending |
 | GEN-02 | Phase 3 | Pending |
 | GEN-03 | Phase 3 | Pending |

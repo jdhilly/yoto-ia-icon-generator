@@ -32,7 +32,7 @@ Plans:
 **Plans:** 1 plan
 
 Plans:
-- [ ] 02-01-PLAN.md — Claude API integration and suggest command implementation
+- [x] 02-01-PLAN.md — Claude API integration and suggest command implementation
 
 **Success Criteria:**
 1. User runs `yoto-icon suggest "bedtime stories"` and sees 3-5 icon name suggestions
@@ -55,10 +55,10 @@ Plans:
 | Phase | Status | Requirements | Completion |
 |-------|--------|--------------|------------|
 | 1 - Foundation | Complete | 5 | 100% |
-| 2 - Suggest Command | Not started | 4 | 0% |
+| 2 - Suggest Command | Complete | 4 | 100% |
 | 3 - Generate Command | Not started | 7 | 0% |
 
-**Total:** 5/16 requirements complete (31%)
+**Total:** 9/16 requirements complete (56%)
 
 ---
 *Roadmap created: 2025-01-31*
