@@ -14,6 +14,10 @@ Three phases that mirror the user workflow: foundation, then the two core comman
 **Goal:** User can install the CLI and it handles API configuration correctly.
 **Dependencies:** None
 **Requirements:** SET-01, SET-02, SET-03, CLI-03, CLI-04
+**Plans:** 1 plan
+
+Plans:
+- [ ] 01-01-PLAN.md — TypeScript CLI scaffolding, help output, and API key handling
 
 **Success Criteria:**
 1. User can install package via `npm install -g yoto-icon` and run `yoto-icon --help`
