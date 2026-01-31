@@ -8,9 +8,9 @@
 ### CLI
 
 - [x] **CLI-01**: User can run `yoto-icon suggest "<text>"` to get icon name suggestions
-- [ ] **CLI-02**: User can run `yoto-icon generate <icon-name>` to create a PNG
-- [ ] **CLI-03**: CLI provides helpful error messages for invalid input
-- [ ] **CLI-04**: CLI shows usage help with `--help`
+- [x] **CLI-02**: User can run `yoto-icon generate <icon-name>` to create a PNG
+- [x] **CLI-03**: CLI provides helpful error messages for invalid input
+- [x] **CLI-04**: CLI shows usage help with `--help`
 
 ### Suggest Command
 
@@ -20,18 +20,18 @@
 
 ### Generate Command
 
-- [ ] **GEN-01**: Creates 16x16 pixel PNG from icon name
-- [ ] **GEN-02**: Uses Claude API to generate pixel grid (16x16 hex color array)
-- [ ] **GEN-03**: Renders pixel grid to PNG file
-- [ ] **GEN-04**: Saves file as `<icon-name>.png` in current directory
-- [ ] **GEN-05**: Uses cute, colorful Yoto-style aesthetic (baked into prompt)
-- [ ] **GEN-06**: Deterministic output (same input = same icon)
+- [x] **GEN-01**: Creates 16x16 pixel PNG from icon name
+- [x] **GEN-02**: Uses Claude API to generate pixel grid (16x16 hex color array)
+- [x] **GEN-03**: Renders pixel grid to PNG file
+- [x] **GEN-04**: Saves file as `<icon-name>.png` in current directory
+- [x] **GEN-05**: Uses cute, colorful Yoto-style aesthetic (baked into prompt)
+- [x] **GEN-06**: Deterministic output (same input = same icon)
 
 ### Setup
 
-- [ ] **SET-01**: Reads Claude API key from `ANTHROPIC_API_KEY` environment variable
-- [ ] **SET-02**: Optional `--api-key` flag overrides env variable (for both commands)
-- [ ] **SET-03**: Installable via npm (global or local)
+- [x] **SET-01**: Reads Claude API key from `ANTHROPIC_API_KEY` environment variable
+- [x] **SET-02**: Optional `--api-key` flag overrides env variable (for both commands)
+- [x] **SET-03**: Installable via npm (global or local)
 
 ## v2 Requirements
 
@@ -56,18 +56,18 @@
 | Requirement | Phase | Status |
 |-------------|-------|--------|
 | CLI-01 | Phase 2 | Complete |
-| CLI-02 | Phase 3 | Pending |
+| CLI-02 | Phase 3 | Complete |
 | CLI-03 | Phase 1 | Complete |
 | CLI-04 | Phase 1 | Complete |
 | SUG-01 | Phase 2 | Complete |
 | SUG-02 | Phase 2 | Complete |
 | SUG-03 | Phase 2 | Complete |
-| GEN-01 | Phase 3 | Pending |
-| GEN-02 | Phase 3 | Pending |
-| GEN-03 | Phase 3 | Pending |
-| GEN-04 | Phase 3 | Pending |
-| GEN-05 | Phase 3 | Pending |
-| GEN-06 | Phase 3 | Pending |
+| GEN-01 | Phase 3 | Complete |
+| GEN-02 | Phase 3 | Complete |
+| GEN-03 | Phase 3 | Complete |
+| GEN-04 | Phase 3 | Complete |
+| GEN-05 | Phase 3 | Complete |
+| GEN-06 | Phase 3 | Complete |
 | SET-01 | Phase 1 | Complete |
 | SET-02 | Phase 1 | Complete |
 | SET-03 | Phase 1 | Complete |
