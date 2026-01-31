@@ -6,23 +6,40 @@ See: .planning/PROJECT.md (updated 2025-01-31)
 **Current focus:** Phase 1
 
 ## Current Status
-- **Phase:** 1 - Foundation
-- **Status:** Not started
-- **Progress:** 0%
+- **Phase:** 1 of 3 (Foundation)
+- **Plan:** 1 of 1 in phase
+- **Status:** Phase complete
+- **Last activity:** 2025-01-31 - Completed 01-01-PLAN.md
+
+**Progress:** [===-------] 33% (1/3 phases)
 
 ## Phase History
-(None yet)
+
+| Phase | Plan | Name | Completed | Duration |
+|-------|------|------|-----------|----------|
+| 01 | 01 | CLI Scaffold | 2025-01-31 | 5min |
 
 ## Accumulated Context
 
 ### Key Decisions
-(None yet)
+
+| Decision | Phase | Rationale |
+|----------|-------|-----------|
+| ESM-only with type: module | 01-01 | Modern Node.js compatibility |
+| Commander.js for CLI | 01-01 | Standard CLI framework with built-in help |
+| API key: flag > env var | 01-01 | Flexibility in testing |
 
 ### Known Issues
-(None yet)
+(None)
 
 ### TODOs
-(None yet)
+(None)
+
+## Session Continuity
+
+- **Last session:** 2025-01-31
+- **Stopped at:** Completed 01-01-PLAN.md
+- **Resume file:** None
 
 ---
-*State initialized: 2025-01-31*
+*State updated: 2025-01-31*
