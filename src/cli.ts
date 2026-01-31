@@ -6,6 +6,7 @@
 import { Command } from "commander";
 import { getApiKey } from "./config.js";
 import { suggestIcons } from "./suggest.js";
+import { generateIcon } from "./generate.js";
 
 export const program = new Command();
 
@@ -52,9 +53,17 @@ program
 program
   .command("generate <icon-name>")
   .description("Generate a 16x16 pixel art PNG from an icon name")
-  .action((iconName: string) => {
-    requireApiKey();
-    console.log(`Coming soon: generate icon for "${iconName}"`);
+  .option("-o, --output <path>", "Output file path (defaults to <icon-name>.png)")
+  .action(async (iconName: string, options: { output?: string }) => {
+    try {
+      const apiKey = requireApiKey();
+      const outputPath = options.output || `${iconName}.png`;
+      const createdPath = await generateIcon(iconName, apiKey, outputPath);
+      console.log(`Created ${createdPath}`);
+    } catch (error) {
+      console.error(`Error: ${error instanceof Error ? error.message : error}`);
+      process.exit(1);
+    }
   });
 
 // Handle unknown commands
